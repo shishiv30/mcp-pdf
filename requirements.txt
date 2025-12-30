@@ -1,0 +1,31 @@
+# Core dependencies
+mcp>=1.0.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# PDF processing
+pypdf2>=3.0.0
+pdfplumber>=0.10.0
+
+# Text processing
+langchain>=0.1.0
+langchain-text-splitters>=0.0.1
+tiktoken>=0.5.0
+
+# Embedding and LLM
+openai>=1.0.0
+anthropic>=0.18.0
+
+# OpenSearch
+opensearch-py>=2.4.0
+
+# Web UI
+fastapi>=0.104.0
+uvicorn>=0.24.0
+jinja2>=3.1.0
+python-multipart>=0.0.6
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+

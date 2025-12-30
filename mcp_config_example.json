@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "pdf-qa-assistant": {
+      "command": "python",
+      "args": [
+        "/absolute/path/to/mcp-pdf/main.py"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "your_openai_api_key_here",
+        "OPENSEARCH_HOST": "localhost",
+        "OPENSEARCH_PORT": "9200",
+        "OPENSEARCH_INDEX_NAME": "pdf_documents",
+        "LLM_MODEL": "gpt-4o-mini",
+        "LLM_PROVIDER": "openai",
+        "EMBEDDING_MODEL": "text-embedding-3-small",
+        "EMBEDDING_PROVIDER": "openai"
+      }
+    }
+  }
+}
+
